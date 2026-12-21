@@ -9,7 +9,19 @@
     "id": "1417379781"
   },
   "websiteUrl": "https://mcp.deadbrands.co/hub/",
-  "version": "0.6.1",
+  "version": "0.6.2",
+  "icons": [
+    {
+      "src": "https://deadbrands.co/assets/img/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://deadbrands.co/assets/img/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
